@@ -1,0 +1,10 @@
+﻿  AP_LR-9.2.cpp
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(17,6): warning C4326: return type of 'main' should be 'int' instead of 'void'
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(32,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(33,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(38,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(39,25): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(27,9): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(28,9): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(29,9): error C4996: 'scanf': This function or variable may be unsafe. Consider using scanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+D:\AP_LR-9.2\AP_LR-9.2\AP_LR-9.2.cpp(48,35): error C4996: 'getch': The POSIX name for this item is deprecated. Instead, use the ISO C and C++ conformant name: _getch. See online help for details.
